@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Generated video artifacts & renders
+edit/
+out/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+contact_sheet.jpg
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.sqlite

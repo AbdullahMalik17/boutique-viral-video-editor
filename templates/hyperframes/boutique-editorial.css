@@ -1,0 +1,21 @@
+/* HyperFrames 18-Token Theme Pack — Boutique Editorial Luxury (CONTRACT.md compliant) */
+:root {
+  --bg: #0f0d0c;
+  --fg: #faf5ee;
+  --muted: #cbbfaf;
+  --surface: rgba(20, 17, 15, 0.62);
+  --border: rgba(242, 224, 189, 0.28);
+  --brand: #c8a26a;
+  --accent: #e5c690;
+  --accent-2: #7a2d3a;
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --radius: 1.6cqmin;
+  --space-1: 1.2cqmin;
+  --space-2: 2.4cqmin;
+  --space-3: 4.0cqmin;
+  --dur-beat: 0.52s;
+  --ease-standard: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-emphasis: cubic-bezier(0.16, 1, 0.3, 1);
+}

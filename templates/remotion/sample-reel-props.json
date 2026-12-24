@@ -1,0 +1,69 @@
+{
+  "collectionTag": "New Festive Drop",
+  "hookText": "Wait till you see the dupatta detail...",
+  "infoChips": [
+    "Pure Organza",
+    "Handcrafted Zardozi",
+    "S / M / L",
+    "Limited Stock"
+  ],
+  "ctaEyebrow": "Worldwide Shipping",
+  "ctaTitle": "Reserve yours before it sells out",
+  "ctaSubtext": "DM for price or order directly on WhatsApp",
+  "ctaAction": "DM 'ORDER' to Book",
+  "grade": "true_luxury",
+  "lightLeakAccent": true,
+  "musicVolume": 0.72,
+  "shots": [
+    {
+      "id": "hook-detail",
+      "src": "edit/base_9x16.mp4",
+      "startFromSec": 0.0,
+      "durationSec": 2.8,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.08,
+      "panX": 0,
+      "panY": -14,
+      "label": "Closer Look"
+    },
+    {
+      "id": "full-reveal",
+      "src": "edit/base_9x16.mp4",
+      "startFromSec": 2.8,
+      "durationSec": 3.2,
+      "zoomStart": 1.04,
+      "zoomEnd": 1.0,
+      "playbackRate": 0.7,
+      "label": "Full Drape"
+    },
+    {
+      "id": "embroidery-pan",
+      "src": "edit/base_9x16.mp4",
+      "startFromSec": 6.0,
+      "durationSec": 2.4,
+      "zoomStart": 1.02,
+      "zoomEnd": 1.09,
+      "panX": 18,
+      "panY": 0,
+      "label": "Handwork"
+    },
+    {
+      "id": "border-finish",
+      "src": "edit/base_9x16.mp4",
+      "startFromSec": 8.4,
+      "durationSec": 3.4,
+      "zoomStart": 1.0,
+      "zoomEnd": 1.06,
+      "panX": -14,
+      "panY": 10
+    },
+    {
+      "id": "outro-hero",
+      "src": "edit/base_9x16.mp4",
+      "startFromSec": 11.8,
+      "durationSec": 3.2,
+      "zoomStart": 1.05,
+      "zoomEnd": 1.0
+    }
+  ]
+}
